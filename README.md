@@ -13,13 +13,13 @@
 二段階返信で声の会話をする拡張。Muse側パッケージ同梱。
 [ダウンロード](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/uchinoko-voice-dialogue-v0.3.9/UchinokoVoiceDialogue-win-v0.3.9-Muse-v1.1.0-r2.zip)
 
-### うちのこ画像棚 Windows版 v0.2.18
+### <img src="images/image-shelf.png" width="48" align="middle"> うちのこ画像棚 Windows版 v0.2.18
 ローカルの画像を棚のように並べて見る道具。
 [ダウンロード](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/uchinoko-image-shelf-v0.2.18/UchinokoImageShelf-v0.2.18-win.zip)
 
 ## Android
 
-### Muse Bridge v0.10.3
+### <img src="images/muse-bridge.png" width="48" align="middle"> Muse Bridge v0.10.3
 センサーと心拍を繋ぐAndroid側の橋。
 [ダウンロード](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/muse-bridge-v0.10.3/MuseBridge-v0.10.3.zip)
 
