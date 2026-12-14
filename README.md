@@ -49,7 +49,7 @@ PNGからプロンプトを外してWebPに変換します。プロンプトは�
 
 [![ダウンロード](https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-v0.10.3-3F51B5?style=for-the-badge)](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/muse-bridge-v0.10.3/MuseBridge-v0.10.3.zip)
 
-センサーと心拍を繋ぐAndroid側の橋。
+うちのこミューズAndroid版の前身アプリ。主な機能がセンサー部分だけの軽量版で、センサーと心拍を繋ぎます。
 
 ### <img src="images/uchinoko-muse.png" width="48" align="middle"> うちのこミューズ Android版 v0.18.21
 
