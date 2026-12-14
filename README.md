@@ -5,11 +5,11 @@
 
 ## Windows
 
-### うちのこミューズ Windows版 v0.9.21
+### <img src="images/uchinoko-muse.png" width="48" align="middle"> うちのこミューズ Windows版 v0.9.21
 声とセンサーで過ごすWindows側の本体。
 [ダウンロード](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/uchinoko-muse-win-v0.9.21/UchinokoMuse-win-v0.9.21.zip)
 
-### うちのこ音声対話 Windows版 v0.3.9 / Muse側 v1.1.0 r2
+### <img src="images/voice-dialogue.png" width="48" align="middle"> うちのこ音声対話 Windows版 v0.3.9 / Muse側 v1.1.0 r2
 二段階返信で声の会話をする拡張。Muse側パッケージ同梱。
 [ダウンロード](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/uchinoko-voice-dialogue-v0.3.9/UchinokoVoiceDialogue-win-v0.3.9-Muse-v1.1.0-r2.zip)
 
@@ -23,7 +23,7 @@
 センサーと心拍を繋ぐAndroid側の橋。
 [ダウンロード](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/muse-bridge-v0.10.3/MuseBridge-v0.10.3.zip)
 
-### うちのこミューズ Android版 v0.18.21
+### <img src="images/uchinoko-muse.png" width="48" align="middle"> うちのこミューズ Android版 v0.18.21
 スマホ側の本体。センサー校正オフセット対応。
 [ダウンロード](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/uchinoko-muse-android-v0.18.21/UchinokoMuse-Android-v0.18.21.zip)
 
