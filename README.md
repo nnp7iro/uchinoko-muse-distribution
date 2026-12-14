@@ -23,8 +23,9 @@
 センサーと心拍を繋ぐAndroid側の橋。
 [ダウンロード](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/muse-bridge-v0.10.3/MuseBridge-v0.10.3.zip)
 
-### うちのこミューズ Android版
-スマホ側の本体。配布版の最終形を確認中です。
+### うちのこミューズ Android版 v0.18.21
+スマホ側の本体。センサー校正オフセット対応。
+[ダウンロード](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/uchinoko-muse-android-v0.18.21/UchinokoMuse-Android-v0.18.21.zip)
 
 ## ブラウザ
 
