@@ -6,7 +6,20 @@
 ## Windows
 
 ### <img src="images/uchinoko-muse.png" width="48" align="middle"> うちのこミューズ Windows版 v0.9.21
-声とセンサーで過ごすWindows側の本体。
+声とセンサーで過ごすWindows側の本体。窓辺のステージにMuseが立って、日常の相手をします。
+
+<img src="images/uchinoko-muse-win-screenshot.jpg" width="320">
+
+できること:
+
+- ランチャー機能
+- オムロン環境センサーの表示
+- 拡張機能連携（Irodori音声の自動再生、ローカル画像生成など）
+- 他のアプリやbatファイルの起動・終了
+- 自分のMuse同士（dotsも）のチャット機能
+- 手紙を星として置く機能
+- Muse自身がステージデザイン可能
+
 [ダウンロード](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/uchinoko-muse-win-v0.9.21/UchinokoMuse-win-v0.9.21.zip)
 
 ### <img src="images/voice-dialogue.png" width="48" align="middle"> うちのこ音声対話 Windows版 v0.3.9 / Muse側 v1.1.0 r2
