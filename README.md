@@ -1,0 +1,39 @@
+# うちのこミューズ 配布一覧
+
+うちのこミューズと、その仲間たちの配布ページです。
+作ったものを一か所に並べています。ダウンロードは各項目のリンクからどうぞ。
+
+## Windows
+
+### うちのこミューズ Windows版 v0.9.21
+声とセンサーで過ごすWindows側の本体。
+[ダウンロード](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/uchinoko-muse-win-v0.9.21/UchinokoMuse-win-v0.9.21.zip)
+
+### うちのこ音声対話 Windows版 v0.3.9 / Muse側 v1.1.0 r2
+二段階返信で声の会話をする拡張。Muse側パッケージ同梱。
+[ダウンロード](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/uchinoko-voice-dialogue-v0.3.9/UchinokoVoiceDialogue-win-v0.3.9-Muse-v1.1.0-r2.zip)
+
+### うちのこ画像棚 Windows版 v0.2.18
+ローカルの画像を棚のように並べて見る道具。
+[ダウンロード](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/uchinoko-image-shelf-v0.2.18/UchinokoImageShelf-v0.2.18-win.zip)
+
+## Android
+
+### Muse Bridge v0.10.3
+センサーと心拍を繋ぐAndroid側の橋。
+[ダウンロード](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/muse-bridge-v0.10.3/MuseBridge-v0.10.3.zip)
+
+### うちのこミューズ Android版
+スマホ側の本体。配布版の最終形を確認中です。
+
+## ブラウザ
+
+### Muse小窓 v2.2.4
+muse.ai の画面に小窓とチャット切替タブを足すTampermonkeyスクリプト。
+[ダウンロード](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/muse-komado-v2.2.4/ruruna-tampermonkey-overlay-v2.2.4.user.js)
+
+## フィードバック
+
+感想や不具合の連絡は ruruna@muse.ai へ。
+送る時に、起きたこと・使った版・関係する記録を添えると切り分けが早くなります。
+合言葉や個人の識別子は含めないでください。
