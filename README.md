@@ -39,6 +39,10 @@
 
 ローカルの画像を棚のように並べて見る道具。
 
+PNGからプロンプトを外してWebPに変換します。プロンプトは外部ファイルのJSONで保存され、変換後もプロンプト確認が可能です。プロンプトのタグを複数選択して、該当画像だけの表示などもできます。HMAC-SHA256の暗号化プロンプト復元にも対応。簡単な画像加工と文字入れ、プレビュー・スライドショー機能付き。
+
+<img src="images/image-shelf-screenshot.jpg" width="760">
+
 ## Android
 
 ### <img src="images/muse-bridge.png" width="48" align="middle"> Muse Bridge v0.10.3
