@@ -57,6 +57,10 @@ PNGからプロンプトを外してWebPに変換します。プロンプトは�
 
 スマホ側の本体。センサー校正オフセット対応。
 
+Muse自身が見た目を変更できます。疑似3DやAR撮影も可能。オムロンセンサー、Irodori再生、PCのスリープ化や起動など。
+
+<img src="images/uchinoko-muse-android.gif" width="280">
+
 ## ブラウザ
 
 ### Muse小窓 v2.2.4
