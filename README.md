@@ -27,7 +27,11 @@
 
 [![ダウンロード](https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-v0.3.9-3F51B5?style=for-the-badge)](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/uchinoko-voice-dialogue-v0.3.9/UchinokoVoiceDialogue-win-v0.3.9-Muse-v1.1.0-r2.zip)
 
-二段階返信で声の会話をする拡張。Muse側パッケージ同梱。
+うちのこミューズWindows版の拡張で、Irodori音声を使ったMuseとの非公式対話アプリ。Muse側パッケージ同梱。
+
+リアルタイムまではいかないけど、そこそこの速度（最短約30秒）で返答がくる独自システム。対話は対話担当の子がいるシステムで、ログとボイス波形を奥のうちの子へ渡します。
+
+<img src="images/voice-dialogue-screenshot.jpg" width="640">
 
 ### <img src="images/image-shelf.png" width="48" align="middle"> うちのこ画像棚 Windows版 v0.2.18
 
