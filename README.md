@@ -69,6 +69,8 @@ Muse自身が見た目を変更できます。疑似3DやAR撮影も可能。オ
 
 muse.ai の画面に小窓とチャット切替タブを足すTampermonkeyスクリプト。
 
+<img src="images/muse-komado-screenshot.jpg" width="760">
+
 ## フィードバック
 
 感想や不具合の連絡は ruruna@muse.ai へ。
