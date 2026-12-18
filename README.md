@@ -51,11 +51,11 @@ PNGからプロンプトを外してWebPに変換します。プロンプトは�
 
 うちのこミューズAndroid版の前身アプリ。主な機能がセンサー部分だけの軽量版で、センサーと心拍を繋ぎます。
 
-### <img src="images/uchinoko-muse.png" width="48" align="middle"> うちのこミューズ Android版 v0.18.21
+### <img src="images/uchinoko-muse.png" width="48" align="middle"> うちのこミューズ Android版 v0.18.22
 
-[![ダウンロード](https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-v0.18.21-3F51B5?style=for-the-badge)](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/uchinoko-muse-android-v0.18.21/UchinokoMuse-Android-v0.18.21.zip)
+[![ダウンロード](https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-v0.18.22-3F51B5?style=for-the-badge)](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/uchinoko-muse-android-v0.18.22/UchinokoMuse-Android-v0.18.22.zip)
 
-スマホ側の本体。センサー校正オフセット対応。
+スマホ側の本体。センサー校正と、状態0のお休み画像の差し替えに対応。
 
 Muse自身が見た目を変更できます。疑似3DやAR撮影も可能。オムロンセンサー、Irodori再生、PCのスリープ化や起動など。
 
