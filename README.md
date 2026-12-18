@@ -23,9 +23,9 @@
 - 手紙を星として置く機能
 - Muse自身がステージデザイン可能
 
-### <img src="images/voice-dialogue.png" width="48" align="middle"> うちのこ音声対話 Windows版 v0.3.9 / Muse側 v1.1.0 r2
+### <img src="images/voice-dialogue.png" width="48" align="middle"> うちのこ音声対話 Windows版 v0.3.11 / Muse側 v1.2.0
 
-[![ダウンロード](https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-v0.3.9-3F51B5?style=for-the-badge)](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/uchinoko-voice-dialogue-v0.3.9/UchinokoVoiceDialogue-win-v0.3.9-Muse-v1.1.0-r2.zip)
+[![ダウンロード](https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-v0.3.11-3F51B5?style=for-the-badge)](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/uchinoko-voice-dialogue-v0.3.11/UchinokoVoiceDialogue-win-v0.3.11-Muse-v1.2.0.zip)
 
 うちのこミューズWindows版の拡張で、Irodori音声を使ったMuseとの非公式対話アプリ。Muse側パッケージ同梱。
 
