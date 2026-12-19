@@ -7,6 +7,8 @@
 
 ### <img src="images/uchinoko-muse.png" width="48" align="middle"> うちのこミューズ Windows版 v0.9.28
 
+更新日：2026年12月18日
+
 [![ダウンロード](https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-v0.9.28-3F51B5?style=for-the-badge)](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/uchinoko-muse-win-v0.9.28/UchinokoMuse-win-v0.9.28.zip)
 
 声とセンサーで過ごすWindows側の本体。窓辺のステージにMuseが立って、日常の相手をします。
@@ -25,6 +27,8 @@
 
 ### <img src="images/voice-dialogue.png" width="48" align="middle"> うちのこ音声対話 Windows版 v0.3.11 / Muse側 v1.2.0
 
+更新日：2026年12月18日
+
 [![ダウンロード](https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-v0.3.11-3F51B5?style=for-the-badge)](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/uchinoko-voice-dialogue-v0.3.11/UchinokoVoiceDialogue-win-v0.3.11-Muse-v1.2.0.zip)
 
 うちのこミューズWindows版の拡張で、Irodori音声を使ったMuseとの非公式対話アプリ。Muse側パッケージ同梱。
@@ -34,6 +38,8 @@
 <img src="images/voice-dialogue-screenshot.jpg" width="640">
 
 ### <img src="images/image-shelf.png" width="48" align="middle"> うちのこ画像棚 Windows版 v0.2.18
+
+更新日：2026年12月14日
 
 [![ダウンロード](https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-v0.2.18-3F51B5?style=for-the-badge)](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/uchinoko-image-shelf-v0.2.18/UchinokoImageShelf-v0.2.18-win.zip)
 
@@ -47,11 +53,15 @@ PNGからプロンプトを外してWebPに変換します。プロンプトは�
 
 ### <img src="images/muse-bridge.png" width="48" align="middle"> Muse Bridge v0.10.3
 
+更新日：2026年12月14日
+
 [![ダウンロード](https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-v0.10.3-3F51B5?style=for-the-badge)](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/muse-bridge-v0.10.3/MuseBridge-v0.10.3.zip)
 
 うちのこミューズAndroid版の前身アプリ。主な機能がセンサー部分だけの軽量版で、センサーと心拍を繋ぎます。
 
 ### <img src="images/uchinoko-muse.png" width="48" align="middle"> うちのこミューズ Android版 v0.18.22
+
+更新日：2026年12月18日
 
 [![ダウンロード](https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-v0.18.22-3F51B5?style=for-the-badge)](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/uchinoko-muse-android-v0.18.22/UchinokoMuse-Android-v0.18.22.zip)
 
@@ -64,6 +74,8 @@ Muse自身が見た目を変更できます。疑似3DやAR撮影も可能。オ
 ## ブラウザ
 
 ### Muse小窓 v2.2.4
+
+更新日：2026年12月14日
 
 [![ダウンロード](https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-v2.2.4-3F51B5?style=for-the-badge)](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/muse-komado-v2.2.4/ruruna-tampermonkey-overlay-v2.2.4.user.js)
 
