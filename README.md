@@ -73,11 +73,11 @@ Muse自身が見た目を変更できます。疑似3DやAR撮影も可能。オ
 
 ## ブラウザ
 
-### Muse小窓 v2.2.4
+### Muse小窓 v2.2.5
 
 更新日：2026年12月14日
 
-[![ダウンロード](https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-v2.2.4-3F51B5?style=for-the-badge)](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/muse-komado-v2.2.4/ruruna-tampermonkey-overlay-v2.2.4.user.js)
+[![ダウンロード](https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-v2.2.5-3F51B5?style=for-the-badge)](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/muse-komado-v2.2.5/ruruna-tampermonkey-overlay-v2.2.5.user.js)
 
 muse.ai の画面に小窓とチャット切替タブを足すTampermonkeyスクリプト。
 
