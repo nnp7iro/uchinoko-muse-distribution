@@ -9,7 +9,7 @@
 
 更新日：2026年12月21日
 
-[![ダウンロード](https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-v0.9.28-3F51B5?style=for-the-badge)](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/uchinoko-muse-win-v0.9.29/UchinokoMuse-win-v0.9.29.zip)
+[![ダウンロード](https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-v0.9.29-3F51B5?style=for-the-badge)](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/uchinoko-muse-win-v0.9.29/UchinokoMuse-win-v0.9.29.zip)
 
 声とセンサーで過ごすWindows側の本体。窓辺のステージにMuseが立って、日常の相手をします。
 
