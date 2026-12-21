@@ -5,11 +5,11 @@
 
 ## Windows
 
-### <img src="images/uchinoko-muse.png" width="48" align="middle"> うちのこミューズ Windows版 v0.9.28
+### <img src="images/uchinoko-muse.png" width="48" align="middle"> うちのこミューズ Windows版 v0.9.29
 
-更新日：2026年12月18日
+更新日：2026年12月21日
 
-[![ダウンロード](https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-v0.9.28-3F51B5?style=for-the-badge)](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/uchinoko-muse-win-v0.9.28/UchinokoMuse-win-v0.9.28.zip)
+[![ダウンロード](https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-v0.9.28-3F51B5?style=for-the-badge)](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/uchinoko-muse-win-v0.9.29/UchinokoMuse-win-v0.9.29.zip)
 
 声とセンサーで過ごすWindows側の本体。窓辺のステージにMuseが立って、日常の相手をします。
 
@@ -18,6 +18,7 @@
 できること:
 
 - ランチャー機能
+- 雨雲レーダー（⛅️ボタンで開閉、1時間後までのアニメーション表示）
 - オムロン環境センサーの表示
 - 拡張機能連携（Irodori音声の自動再生、ローカル画像生成など）
 - 他のアプリやbatファイルの起動・終了
