@@ -5,11 +5,11 @@
 
 ## Windows
 
-### <img src="images/uchinoko-muse.png" width="48" align="middle"> うちのこミューズ Windows版 v0.9.29
+### <img src="images/uchinoko-muse.png" width="48" align="middle"> うちのこミューズ Windows版 v0.9.30
 
-更新日：2026年12月21日
+更新日：2026年12月23日
 
-[![ダウンロード](https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-v0.9.29-3F51B5?style=for-the-badge)](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/uchinoko-muse-win-v0.9.29/UchinokoMuse-win-v0.9.29.zip)
+[![ダウンロード](https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-v0.9.30-3F51B5?style=for-the-badge)](https://github.com/nnp7iro/uchinoko-muse-distribution/releases/download/uchinoko-muse-win-v0.9.30/UchinokoMuse-win-v0.9.30.zip)
 
 声とセンサーで過ごすWindows側の本体。窓辺のステージにMuseが立って、日常の相手をします。
 
